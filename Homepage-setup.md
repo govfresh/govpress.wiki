@@ -1,6 +1,6 @@
 ## Hero unit
 
-Setting up the homepage hero unit:
+To set up the homepage hero unit:
 
 1. Go to 'Widgets' in WordPress admin.
 1. Add select widgets to the 'Home Page Hero' widget.
@@ -9,3 +9,23 @@ Setting up the homepage hero unit:
 
 ## Icon menu
 
+To set up the homepage icon menu:
+
+1. Create a menu with menu name 'icon.'
+1. Add your menu items.
+1. For 'Theme locations' select 'Icon Menu.'
+1. Save your menu.
+
+Adding the icons:
+
+GovPress uses the [Font Awesome](http://fontawesome.io/icons/) icon set for the icon menu.
+
+To add icons for each menu item:
+
+1. Navigate to the menu item's 'CSS Classes' field.
+1. Input the Font Awesome code for your desired icon (ex: 'fa-gavel').
+1. Save menu.
+
+Example: 
+
+![Icon Menu](http://govpress.co/wp-content/uploads/2014/03/iconmenu.png)
