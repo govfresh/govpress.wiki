@@ -7,7 +7,7 @@ Setting up the homepage hero unit:
 3. Save widget.
 4. Refresh homepage and hero unit will display.
 
-http://govpress.co/wp-content/uploads/2014/03/homepagehero.png
+![Home Page Hero](http://govpress.co/wp-content/uploads/2014/03/homepagehero.png)
 
 ## Icon menu
 
