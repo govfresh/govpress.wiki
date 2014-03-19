@@ -46,6 +46,6 @@ Example:
 
 ## GovPress home
 
-[Visit the GovPress homepage](http://govpress.co).
+[Visit the GovPress homepage &raquo;](http://govpress.co)
 
 ![GovPress](http://govpress.co/wp-content/uploads/2014/03/homepage.png)
