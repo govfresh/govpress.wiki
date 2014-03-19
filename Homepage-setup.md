@@ -2,8 +2,8 @@
 
 To create your homepage:
 
-1. Create a new page in WordPress.
-1. Set the page page template to 'Home Page.'
+1. Create a new page.
+1. Set the page template to 'Home Page.'
 1. Save your page.
 
 ![Home Page](http://govpress.co/wp-content/uploads/2014/03/templatehomepage.png)
@@ -23,14 +23,14 @@ Example:
 
 ## Icon menu
 
-To set up the homepage icon menu:
+### Create menu
 
 1. Create a menu with menu name 'icon.'
 1. Add your menu items.
 1. For 'Theme locations' select 'Icon Menu.'
 1. Save your menu.
 
-Adding the icons:
+### Add the icons
 
 GovPress uses the [Font Awesome](http://fontawesome.io/icons/) icon set for the icon menu.
 
