@@ -1,6 +1,6 @@
 ## Create your homepage
 
-To create you homepage:
+To create your homepage:
 
 1. Create a new page in WordPress.
 1. Set the page page template to 'Home Page.'
