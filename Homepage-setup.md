@@ -1,3 +1,11 @@
+## Create your homepage
+
+1. Create a new page in WordPress.
+1. Set the page page template to 'Home Page.'
+1. Save your page.
+
+![Home Page](http://govpress.co/wp-content/uploads/2014/03/templatehomepage.png)
+
 ## Hero unit
 
 To set up the homepage hero unit:
