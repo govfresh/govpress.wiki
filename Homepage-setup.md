@@ -43,3 +43,9 @@ To add icons for each menu item:
 Example: 
 
 ![Icon Menu](http://govpress.co/wp-content/uploads/2014/03/iconmenu.png)
+
+## GovPress home
+
+[GovPress](http://govpress.co)
+
+[GovPress]http://govpress.co/wp-content/uploads/2014/03/homepage.png
