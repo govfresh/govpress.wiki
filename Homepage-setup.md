@@ -32,6 +32,8 @@ Example:
 
 ### Add the icons
 
+NOTE: Make sure you've set the CSS option in the 'Screen Options' tab in the top right of your screen in the 'Menus' section. 
+
 GovPress uses the [Font Awesome](http://fontawesome.io/icons/) icon set for the icon menu.
 
 To add icons for each menu item:
