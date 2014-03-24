@@ -1,5 +1,7 @@
 ## Create your homepage
 
+[Video tutorial](http://vimeo.com/89721249)
+
 To create your homepage:
 
 1. Create a new page.
