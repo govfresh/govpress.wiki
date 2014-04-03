@@ -48,6 +48,14 @@ Example:
 
 ![Icon Menu](http://govpress.co/wp-content/uploads/2014/03/iconmenu.png)
 
+## Homepage featured widgets
+
+Add widgets to your homepage template using the "Home Page Featured" widgets section.
+
+Example:
+
+![Home Page Featured](http://govpress.co/wp-content/uploads/2014/04/homepagefeatured.png)
+
 ## GovPress home
 
 [Visit the GovPress homepage &raquo;](http://govpress.co)
