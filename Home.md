@@ -17,3 +17,4 @@ GovPress is a free WordPress theme for government and public-sector websites, de
 
 * [GovPress on GitHub](https://github.com/govfresh/govpress)
 * [GovPress on WordPress.org](https://wordpress.org/themes/govpress/)
+* [Release Notes](https://github.com/govfresh/govpress/releases)

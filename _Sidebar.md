@@ -9,3 +9,4 @@
 * [Widget Areas](Widget-Areas)
 * [Templates](Templates)
 * [Development](Development)
+* [Release Notes](https://github.com/govfresh/govpress/releases)
