@@ -17,7 +17,7 @@ All settings below are under Appearance > Customize.
 
 ## Accessibility
 
-* **Keep AAA contrast** — when on, any color under Colors with less than 7:1 contrast is not used, and GovPress uses its own color instead. On for new sites. Sites that already had their own colors when they updated to GovPress 1.6.0 have it off, so their look doesn't change. Turn it on to make sure your colors meet WCAG AAA
+* **Keep AAA contrast** — when on, any color under Colors with less than 7:1 contrast is not used, and GovPress uses its own color instead. On for new sites. Sites that already had their own colors when they updated to GovPress 2.1 have it off, so their look doesn't change. Turn it on to make sure your colors meet WCAG AAA
 * **Show breadcrumbs** — shows a trail of links, like Home / About / Contact, above posts, pages, archives and search results, so visitors can see where they are. Off by default. When it's on, GovPress shows its own breadcrumbs instead of Yoast SEO's
 
 ## Banner & Menu Position
