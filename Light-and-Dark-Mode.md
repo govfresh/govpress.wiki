@@ -4,7 +4,7 @@ GovPress automatically switches between a light and dark color scheme based on t
 
 ## What changes in dark mode
 
-* Background, text, and surface colors switch to a tested dark palette
+* Background, text, and surface colors switch to a tested dark palette. Text and links have at least 7:1 contrast (WCAG AAA) in both modes
 * The site banner uses a fixed neutral dark color instead of the site's Primary Color, so it never clashes with the dark background
 * Links stay a similar blue in both modes for consistency
 * The browser's own UI (address bar color on mobile) matches the active mode
