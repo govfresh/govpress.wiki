@@ -8,6 +8,8 @@ GovPress automatically switches between a light and dark color scheme based on t
 * The site banner uses a fixed neutral dark color instead of the site's Primary Color, so it never clashes with the dark background
 * Links stay a similar blue in both modes for consistency
 * The browser's own UI (address bar color on mobile) matches the active mode
+* The theme sets `color-scheme: light dark`, so the parts the browser draws itself also switch: checkboxes, radios, select lists and their open menus, date and time pickers, number spin buttons, the search clear button and scrollbars
+* Embedded content (an `<iframe>`) that doesn't declare its own color scheme shows on a white background in dark mode, so its dark text stays readable. Embeds that support dark mode blend in
 
 ## Dark Mode Logo
 

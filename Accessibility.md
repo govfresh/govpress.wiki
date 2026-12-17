@@ -51,10 +51,32 @@ Every text color has at least 7:1 contrast with the background it sits on.
 | Link hover on page | `#162e51` on `#f8f8f8`: 12.81:1 | `#b8d8ff` on `#2d2e30`: 9.26:1 |
 | White text on Primary Color (menu, banner, buttons) | `#fff` on `#1a4480`: 9.62:1 | `#fff` on `#2d2e30`: 13.59:1 |
 | Form field and button edges | `#71767a` on `#fff`: 4.59:1 | `#a9aeb1` on `#2d2e30`: 6.07:1 |
+| Select list arrow | `#1c1d1f` on `#fff`: 16.87:1 | `#f0f0f1` on `#2d2e30`: 11.93:1 |
+| Checked checkbox and radio | `#1a4480` on `#fff`: 9.62:1 | `#8ec1ff` on `#2d2e30`: 7.26:1 |
 
 Form field and button edges only need 3:1 (WCAG 1.4.11). They're listed because they're the edges you see.
 
 The Customizer warns you when a color you pick is below 7:1. Turn on **Keep AAA contrast** (Appearance > Customize > Accessibility) to have GovPress ignore any such color. See [Customizer Configuration](Customizer-Configuration).
+
+### Form controls
+
+GovPress sets `color-scheme: light dark`, so the browser draws its own parts of a form (checkboxes, radios, select menus, date pickers, spin buttons, scrollbars) in the visitor's mode. Before this, they stayed light in dark mode, and some fields showed light text on a white box.
+
+Every kind of text field (text, email, URL, phone, password, search, number, date, time, date and time, month, week, and fields with no type) and every select list gets the same colors, edge and 44px height. A label that wraps its checkbox or radio is 44px tall, so the whole line can be clicked. Select lists draw their own arrow, since Safari won't size a native one. In high contrast mode they go back to the native look.
+
+Edges and icons the browser draws, measured in Chrome, Firefox and Safari, light and dark. All are at least 3:1 (WCAG 1.4.11):
+
+| Part | Lowest measured |
+|---|---|
+| Unchecked checkbox edge | 3.68:1 (Chrome dark) |
+| Unchecked radio edge | 3.49:1 (Chrome dark) |
+| Date, time and calendar icons | 5.26:1 (Firefox light) |
+| Number spin buttons | 3.43:1 (Firefox light) |
+| Search clear (x) button | 5.26:1 (Safari dark) |
+
+Safari has no calendar icon, and Firefox has no search clear button or month and week pickers, so those don't apply there.
+
+Known gap: in Safari, an empty date or time field shows today's date in a light gray the browser picks (2.15:1 in light mode, 4.92:1 in dark). CSS can't change that gray without also changing a filled-in date, so it is left as is. The theme has no date fields of its own. Only plugin forms would show this.
 
 ## WCAG 2.2 AAA
 
