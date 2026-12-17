@@ -19,7 +19,7 @@ The site logo needs alt text to have an accessible name for its link to the home
 ## Keyboard navigation
 
 * A "Skip to content" link is the first focusable element on every page, letting keyboard users bypass the header and menu.
-* Interactive elements (menu toggle, search, form fields) have visible focus outlines.
+* Interactive elements (menu toggle, search, form fields) have visible focus outlines. Focus and pressing a button only add an outline or shadow, never a size change, so the page doesn't jump as you tab through it.
 * The mobile menu toggle button has a text label for screen readers, not just an icon.
 * The mobile menu toggle tells screen readers whether the menu is open or closed (`aria-expanded`).
 * Submenus open when you tab into them and close when you tab out.
