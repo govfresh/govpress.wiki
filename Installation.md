@@ -17,4 +17,4 @@ Download or clone this repository into `wp-content/themes/govpress`, then activa
 git clone https://github.com/govfresh/govpress.git wp-content/themes/govpress
 ```
 
-See [Development](Development) if you're installing from GitHub and plan to make changes — the shipped `style.css` is compiled from `scss/style.scss` and needs a build step to regenerate.
+See [Development](Development) if you're installing from GitHub and plan to make changes. You can edit `style.css` directly; there is no build step.
