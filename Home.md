@@ -1,6 +1,6 @@
 # GovPress
 
-GovPress is a free WordPress theme for government and public-sector websites, designed around WCAG accessibility guidelines with automatic light and dark mode that follows each visitor's device settings — no toggle required.
+GovPress is a free WordPress theme for government websites. It helps cities, counties, states, schools and public agencies build sites that everyone can use. It meets WCAG 2.2 AA, plus the stricter AAA rules that a theme can control. Dark mode turns on by itself when a visitor's device is set to dark, and form fields, checkboxes and drop-down lists switch too.
 
 ## Documentation
 
